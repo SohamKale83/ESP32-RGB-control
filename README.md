@@ -24,6 +24,7 @@ That web page, stored and served from the ESP32's onboard flash using **LittleFS
 
 
 ---
+
 <div align="center">
 
 ## 🛠️ Hardware Components Required
@@ -37,8 +38,8 @@ That web page, stored and served from the ESP32's onboard flash using **LittleFS
 | 5 | 220Ω resistor | 3 |
 
 </div>
----
 
+---
 
 ## 🚀 Getting Started
 
