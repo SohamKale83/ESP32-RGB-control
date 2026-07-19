@@ -22,6 +22,7 @@ That web page, stored and served from the ESP32's onboard flash using **LittleFS
 > [!TIP]
 > Because everything runs locally on the ESP32 itself (no Wi-Fi router, no internet, no cloud service), this is a fully self-contained, standalone demo of embedded web hosting.
 
+<div align="center">
 ---
 
 ## 🛠️ Hardware Components Required
@@ -35,6 +36,8 @@ That web page, stored and served from the ESP32's onboard flash using **LittleFS
 | 5 | 220Ω resistor | 3 |
 
 ---
+
+</div>
 
 ## 🚀 Getting Started
 
