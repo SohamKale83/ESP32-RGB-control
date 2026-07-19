@@ -24,6 +24,18 @@ That web page, stored and served from the ESP32's onboard flash using **LittleFS
 
 ---
 
+## 🛠️ Hardware Components Required
+
+|Sr no. | Component | Quantity |
+|---|---|---|
+| 1 | ESP32 | 1 |
+| 2 | RGB Led | 1 |
+| 3 | Jumper wires | 7 |
+| 4 | Breadboard | 1 |
+| 5 | 220Ω resistor | 3 |
+
+---
+
 ## 🚀 Getting Started
 
 ### Clone the Repository
@@ -43,7 +55,6 @@ This downloads the full project — the ESP32 firmware and the web page files �
    - **Tools → Board → your ESP32 board model**
    - **Tools → Port → (your COM port)**
 4. **Upload the web page files to LittleFS:**
-   - 
    - Make sure the **LittleFS Upload Tool** is installed for your Arduino IDE version.
    - Use **Tools → ESP32 LittleFS Data Upload** to flash the contents of the `data/` folder onto the ESP32's filesystem.
 5. Once the filesystem upload finishes, click **Upload** ⬆️ to flash the main firmware.
