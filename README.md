@@ -52,6 +52,14 @@ That web page, stored and served from the ESP32's onboard flash using **LittleFS
 
 ---
 
+## 🔌Wiring / Schematic
+
+| Schematic |
+| :---: |
+| ![drawing](docs/images/Schematic.png) |
+
+---
+
 ## 🚀 Getting Started
 
 ### Clone the Repository
