@@ -42,6 +42,8 @@ That web page, stored and served from the ESP32's onboard flash using **LittleFS
 
 ## 📷 Photos
 
+<div align="center">
+
 | Top-view |
 | :---: |
 | ![top_view](docs/images/top_view.jpg) |
@@ -50,13 +52,32 @@ That web page, stored and served from the ESP32's onboard flash using **LittleFS
 | :---: |
 | ![side-view](docs/images/side_view.jpg) |
 
+</div>
+
 ---
 
+## Demo 
+
+<div align="center">
+
+![gif](docs/images/working_gf.gif)
+
+</div>
+
+>[!NOTE]
+>The working demo of the project will be uploaded in the future don't worry.
+
+--- 
+
 ## 🔌Wiring / Schematic
+
+<div align="center">
 
 | Schematic |
 | :---: |
 | ![drawing](docs/images/Schematic.png) |
+
+</div>
 
 ---
 
