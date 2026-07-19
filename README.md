@@ -29,8 +29,8 @@ That web page, stored and served from the ESP32's onboard flash using **LittleFS
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/SohamKale83/esp32-wifi-rgb-controller.git
-cd esp32-wifi-rgb-controller
+git clone https://github.com/SohamKale83/ESP32-RGB-control.git
+cd ESP32-RGB-control
 ```
 
 This downloads the full project — the ESP32 firmware and the web page files — to your computer.
@@ -43,6 +43,7 @@ This downloads the full project — the ESP32 firmware and the web page files �
    - **Tools → Board → your ESP32 board model**
    - **Tools → Port → (your COM port)**
 4. **Upload the web page files to LittleFS:**
+   - 
    - Make sure the **LittleFS Upload Tool** is installed for your Arduino IDE version.
    - Use **Tools → ESP32 LittleFS Data Upload** to flash the contents of the `data/` folder onto the ESP32's filesystem.
 5. Once the filesystem upload finishes, click **Upload** ⬆️ to flash the main firmware.

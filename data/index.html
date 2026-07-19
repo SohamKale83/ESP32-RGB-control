@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGB Led Control</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo.png" type="image/png">
+</head>
+<body>
+    <main class="card">
+        <h1>RGB LED Control</h1>
+        <form method="POST" class="controls" onsubmit="return false;">
+            <label for="color-id" class="label">Pick a color</label>
+            <div class="picker-row">
+                <input type="color" name="colour-picker" id="color-id" value="#ff0000">
+                <div class="swatch" id="swatch" aria-hidden="true"></div>
+            </div>
+            <div class="values">
+                <input type="text" id="hex" readonly>
+            </div>
+            <div class="actions">
+                <button type="submit" id="submit-btn">Set Color</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
