@@ -71,6 +71,18 @@ cd ESP32-RGB-control
 
 This downloads the full project — the ESP32 firmware and the web page files — to your computer.
 
+### Hardware Setup 
+
+You'll need all the components listed in the Hardware Required section above.
+
+1. Insert the ESP32 into the breadboard, making sure there are free rows aligned with the GPIO pins used in the code — you'll need clear access to each pin referenced in the program.
+2. Connect the jumper wires, and place the resistors and RGB LED according to the wiring diagram provided in this repo.
+3. Note that the RGB LED used here is common cathode — make sure your wiring matches this configuration, as a common anode LED will require different connections (and inverted PWM logic in the code).
+
+
+> [!WARNING]
+> Double-check the LED type before powering on. Connecting a common anode LED as if it were common cathode (or vice versa) can cause it to behave incorrectly or not light up at all.
+
 ### Upload the Project to Your ESP32
 
 1. Open the Arduino IDE and make sure the **ESP32 board package** is installed (**Tools → Board → Boards Manager → search "esp32" → Install**).
