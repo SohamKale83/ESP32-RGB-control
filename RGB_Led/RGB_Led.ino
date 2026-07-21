@@ -5,7 +5,11 @@ z#include<WiFi.h>
 
 WebServer server(80);
 
+<<<<<<< HEAD:RGB_Led/RGB_Led.ino
 const char* ssid = "Esp32 💗";
+=======
+const char* ssid = "Esp32 💘";
+>>>>>>> e71835ec84ba36971203f1085377cfaf2b711492:Code/RGB_Led.ino
 const char* password = "Esp32_1234";
 
 const int redpin = 25;
