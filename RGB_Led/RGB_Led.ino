@@ -1,12 +1,12 @@
-#include<WiFi.h>
+z#include<WiFi.h>
 #include<WebServer.h>
 #include<LittleFS.h>
 #include<ArduinoJson.h>
 
 WebServer server(80);
 
-const char* ssid = "Esp32 💘";
-const char* password = "Kalyani_priyadarshan";
+const char* ssid = "Esp32 💗";
+const char* password = "Esp32_1234";
 
 const int redpin = 25;
 const int greenpin = 26;
